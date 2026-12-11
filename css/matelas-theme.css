@@ -1,0 +1,984 @@
+/*
+ * 67 Alsace innove — V6 / Page nettoyage de matelas.
+ * Contrastes marqués, typographie lisible, mise en page accessible aux seniors.
+ * Les règles ci-dessous sont volontairement limitées à cette page.
+ */
+.mattress-page {
+  --mattress-deep: #303633;
+  --mattress-blue: #28583F;
+  --mattress-turquoise: #28583F;
+  --mattress-yellow: #B99B83;
+  --mattress-ink: #303633;
+  --mattress-soft: #EDF3ED;
+}
+
+.mattress-page .site-nav .nav-feature {
+  background: #DCE8DC;
+  border-left: 5px solid var(--mattress-turquoise);
+  color: #303633;
+  font-weight: 850;
+}
+
+.mattress-page .header-devis {
+  background: var(--mattress-blue);
+}
+
+.mattress-page .mattress-hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(66px, 8vw, 108px) 0;
+  background:
+    radial-gradient(ellipse at 95% 10%, rgb(48 54 51 / 38%) 0%, transparent 43%),
+    linear-gradient(120deg, #303633 0%, #28583F 58%, #28583F 100%);
+}
+
+.mattress-page .mattress-hero::after {
+  position: absolute;
+  right: -150px;
+  bottom: -230px;
+  width: 450px;
+  height: 450px;
+  border: 2px solid rgb(255 255 255 / 25%);
+  border-radius: 50%;
+  pointer-events: none;
+  content: '';
+}
+
+.mattress-page .mattress-hero-grid {
+  position: relative;
+  z-index: 1;
+}
+
+.mattress-page .mattress-hero .section-label {
+  color: var(--mattress-yellow);
+  font-size: 14px;
+  letter-spacing: 0.12em;
+}
+
+.mattress-page .mattress-hero h1 {
+  color: #fff;
+  font-size: clamp(43px, 5.2vw, 71px);
+  line-height: 1.11;
+}
+
+.mattress-page .mattress-hero h1 em {
+  color: var(--mattress-yellow);
+}
+
+.mattress-page .mattress-hero p:not(.section-label) {
+  color: #EDF3ED;
+  font-size: clamp(18px, 1.6vw, 21px);
+  line-height: 1.75;
+}
+
+.mattress-page .mattress-hero .button-primary,
+.mattress-page .mattress-cta .button-primary {
+  background: var(--mattress-yellow);
+  color: var(--mattress-deep);
+  font-size: 17px;
+  font-weight: 850;
+}
+
+.mattress-page .mattress-hero .button-primary:hover,
+.mattress-page .mattress-cta .button-primary:hover {
+  background: #B99B83;
+}
+
+.mattress-page .mattress-hero .button-secondary {
+  border-color: #6D9174;
+  background: #ffffff;
+  color: var(--mattress-deep);
+  font-size: 17px;
+}
+
+.mattress-page .mattress-illustration {
+  min-height: 395px;
+  border: 4px solid rgb(255 255 255 / 40%);
+  background: linear-gradient(140deg, #DCE8DC 0%, #EDF3ED 52%, #6D9174 100%);
+  box-shadow: 0 28px 70px rgb(48 54 51 / 24%);
+}
+
+.mattress-page .mattress-art::before {
+  background: #28583F;
+  box-shadow: 0 24px 0 #303633;
+}
+
+.mattress-page .mattress-art::after {
+  border-color: #28583F;
+  background: repeating-linear-gradient(65deg, #fff 0 19px, #EDF3ED 20px 38px);
+}
+
+.mattress-page .mattress-illustration small {
+  color: #303633;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Why the mattress should be maintained. */
+.mattress-page .mattress-why {
+  background: linear-gradient(180deg, #EDF3ED 0%, #FAFAF7 100%);
+}
+
+.mattress-page .mattress-why-intro {
+  display: grid;
+  grid-template-columns: 0.95fr 1fr;
+  align-items: end;
+  gap: clamp(24px, 6vw, 90px);
+  margin-bottom: 36px;
+}
+
+.mattress-page .mattress-why-intro .section-label {
+  color: #28583F;
+  font-size: 14px;
+}
+
+.mattress-page .mattress-why-intro h2 {
+  max-width: 650px;
+  color: var(--mattress-deep);
+}
+
+.mattress-page .mattress-why-intro h2 em {
+  color: #28583F;
+}
+
+.mattress-page .mattress-why-intro > p {
+  max-width: 670px;
+  margin: 0;
+  color: #303633;
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+.mattress-page .mattress-reasons {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.mattress-page .mattress-reason {
+  padding: clamp(24px, 3vw, 35px);
+  border: 1px solid #DCE8DC;
+  border-top: 7px solid #28583F;
+  border-radius: 9px;
+  background: white;
+  box-shadow: 0 12px 27px rgb(48 54 51 / 7%);
+}
+
+.mattress-page .mattress-reason:nth-child(2) {
+  border-top-color: #B99B83;
+}
+
+.mattress-page .mattress-reason:nth-child(3) {
+  border-top-color: #28583F;
+}
+
+.mattress-page .mattress-reason-number {
+  display: inline-grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 50%;
+  background: #DCE8DC;
+  color: #303633;
+  font-size: 16px;
+  font-weight: 850;
+}
+
+.mattress-page .mattress-reason:nth-child(2) .mattress-reason-number {
+  background: #F4EBE3;
+  color: #705344;
+}
+
+.mattress-page .mattress-reason h3 {
+  margin: 20px 0 11px;
+  color: var(--mattress-deep);
+  font-size: clamp(22px, 2vw, 26px);
+  line-height: 1.3;
+}
+
+.mattress-page .mattress-reason p {
+  margin: 0;
+  color: #28583F;
+  font-size: 18px;
+  line-height: 1.72;
+}
+
+.mattress-page .mattress-care-tip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin-top: 27px;
+  padding: 29px 34px;
+  border-radius: 9px;
+  background: var(--mattress-deep);
+  color: white;
+}
+
+.mattress-page .mattress-care-tip strong {
+  color: var(--mattress-yellow);
+  font-size: 23px;
+}
+
+.mattress-page .mattress-care-tip p {
+  max-width: 850px;
+  margin: 6px 0 0;
+  color: #EDF3ED;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.mattress-page .mattress-care-tip a {
+  display: inline-flex;
+  min-height: 54px;
+  align-items: center;
+  flex: none;
+  gap: 7px;
+  padding: 12px 21px;
+  border-radius: 7px;
+  background: var(--mattress-yellow);
+  color: var(--mattress-deep);
+  font-size: 16px;
+  font-weight: 850;
+  text-align: center;
+}
+
+.mattress-page .mattress-care-tip a:hover {
+  background: #B99B83;
+}
+
+/* Other service sections retain stronger identity without adding noise. */
+.mattress-page .mattress-solutions {
+  background: white;
+}
+
+.mattress-page .mattress-solutions .section-label,
+.mattress-page .mattress-process .section-label {
+  color: #28583F;
+  font-size: 14px;
+}
+
+.mattress-page .mattress-feature {
+  border-color: #DCE8DC;
+  border-top: 6px solid #28583F;
+  box-shadow: 0 10px 25px rgb(48 54 51 / 6%);
+}
+
+.mattress-page .mattress-feature:nth-child(2) {
+  border-top-color: #B99B83;
+}
+
+.mattress-page .mattress-feature:nth-child(3) {
+  border-top-color: #28583F;
+}
+
+.mattress-page .mattress-feature b {
+  color: #28583F;
+}
+
+.mattress-page .mattress-feature h3,
+.mattress-page .mattress-steps-grid h3 {
+  color: var(--mattress-deep);
+}
+
+.mattress-page .mattress-feature p,
+.mattress-page .mattress-steps-grid p,
+.mattress-page .mattress-note {
+  color: #28583F;
+  font-size: 18px;
+}
+
+.mattress-page .mattress-process {
+  background: #EDF3ED;
+}
+
+.mattress-page .mattress-steps-grid article {
+  padding: 25px 22px;
+  border: 1px solid #DCE8DC;
+  border-top: 5px solid var(--mattress-turquoise);
+  border-radius: 8px;
+  background: white;
+}
+
+.mattress-page .mattress-steps-grid span {
+  color: #28583F;
+}
+
+.mattress-page .mattress-note {
+  margin-top: 30px;
+  padding: 20px 25px;
+  border-left: 5px solid #B99B83;
+  border-radius: 6px;
+  background: #F4EBE3;
+  color: #705344;
+}
+
+.mattress-page .mattress-cta {
+  background:
+    radial-gradient(ellipse at 95% 0%, rgb(48 54 51 / 25%), transparent 43%),
+    #303633;
+}
+
+.mattress-page .mattress-cta h2 em {
+  color: var(--mattress-yellow);
+}
+
+.mattress-page .mattress-cta > .container > .section-label {
+  color: var(--mattress-yellow);
+  font-size: 14px;
+}
+
+.mattress-page .mattress-quick-form {
+  border: 2px solid #DCE8DC;
+  box-shadow: 0 12px 28px rgb(48 54 51 / 15%);
+}
+
+.mattress-page .mattress-quick-form label {
+  color: var(--mattress-deep);
+  font-size: 16px;
+}
+
+.mattress-page .mattress-quick-form input,
+.mattress-page .mattress-quick-form select {
+  border-color: #6D9174;
+  font-size: 17px;
+}
+
+.mattress-page .mattress-quick-form :is(input, select):focus-visible,
+.mattress-page a:focus-visible,
+.mattress-page button:focus-visible {
+  outline: 3px solid #705344;
+  outline-offset: 3px;
+}
+
+@media (max-width: 950px) {
+  .mattress-page .mattress-why-intro {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .mattress-page .mattress-reasons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mattress-page .mattress-care-tip {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 590px) {
+  .mattress-page .mattress-hero {
+    padding: 53px 0 61px;
+  }
+
+  .mattress-page .mattress-hero h1 {
+    font-size: clamp(37px, 9.4vw, 47px);
+  }
+
+  .mattress-page .mattress-illustration {
+    min-height: 270px;
+  }
+
+  .mattress-page .mattress-why-intro > p,
+  .mattress-page .mattress-reason p {
+    font-size: 18px;
+  }
+
+  .mattress-page .mattress-reasons {
+    grid-template-columns: 1fr;
+  }
+
+  .mattress-page .mattress-care-tip {
+    padding: 25px 21px;
+  }
+
+  .mattress-page .mattress-care-tip a {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .mattress-page .mattress-quick-form label,
+  .mattress-page .mattress-quick-form input,
+  .mattress-page .mattress-quick-form select {
+    font-size: 17px;
+  }
+}
+
+/* V8 : contraste renforcé et lecture simplifiée pour tous les âges. */
+.mattress-page .mattress-why {
+  background: linear-gradient(135deg, #EDF3ED 0%, #EDF3ED 55%, #F4EBE3 100%);
+}
+.mattress-page .mattress-why-intro h2 {
+  font-size: clamp(34px, 4vw, 54px);
+}
+.mattress-page .mattress-why-intro > p {
+  color: #303633;
+  font-size: clamp(19px, 1.7vw, 22px);
+  line-height: 1.7;
+}
+.mattress-page .mattress-reason {
+  border: 2px solid #6D9174;
+  border-top: 9px solid #28583F;
+  box-shadow: 0 15px 32px rgb(48 54 51 / 12%);
+}
+.mattress-page .mattress-reason:nth-child(2) {
+  border-color: #B99B83;
+  border-top-color: #705344;
+  background: #F4EBE3;
+}
+.mattress-page .mattress-reason:nth-child(3) {
+  border-color: #28583F;
+  border-top-color: #28583F;
+  background: #FAFAF7;
+}
+.mattress-page .mattress-reason p {
+  color: #303633;
+  font-size: clamp(18px, 1.5vw, 20px);
+  line-height: 1.7;
+}
+.mattress-page .mattress-reason-number {
+  width: 54px;
+  height: 54px;
+  font-size: 20px;
+}
+.mattress-page .mattress-care-tip {
+  border: 2px solid #28583F;
+  background: #303633;
+}
+.mattress-page .mattress-care-tip p {
+  font-size: 19px;
+}
+.mattress-page .mattress-feature {
+  border-top-width: 8px;
+}
+@media (max-width: 760px) {
+  .mattress-page .mattress-why-intro { grid-template-columns: 1fr; gap: 14px; }
+  .mattress-page .mattress-reasons { grid-template-columns: 1fr; }
+  .mattress-page .mattress-reason { padding: 25px; }
+  .mattress-page .mattress-care-tip { flex-direction: column; align-items: stretch; padding: 23px; }
+}
+
+
+/* Clearer mattress comparison replacing the weak before/after visual. */
+.mattress-page .mattress-contrast-showcase {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 8px;
+}
+
+.mattress-page .mattress-contrast-card {
+  padding: clamp(24px, 3vw, 34px);
+  border-radius: 14px;
+  box-shadow: 0 18px 38px rgb(48 54 51 / 10%);
+}
+
+.mattress-page .mattress-contrast-before {
+  border: 2px solid #B99B83;
+  background: linear-gradient(180deg, #F4EBE3 0%, #F4EBE3 100%);
+}
+
+.mattress-page .mattress-contrast-after {
+  border: 2px solid #6D9174;
+  background: linear-gradient(180deg, #EDF3ED 0%, #FAFAF7 100%);
+}
+
+.mattress-page .mattress-contrast-kicker {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.mattress-page .mattress-contrast-before .mattress-contrast-kicker {
+  background: #B99B83;
+  color: #705344;
+}
+
+.mattress-page .mattress-contrast-after .mattress-contrast-kicker {
+  background: #28583F;
+  color: #ffffff;
+}
+
+.mattress-page .mattress-contrast-card h3 {
+  margin: 16px 0 14px;
+  color: var(--mattress-deep);
+  font-size: clamp(24px, 2vw, 31px);
+}
+
+.mattress-page .mattress-contrast-card ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mattress-page .mattress-contrast-card li {
+  position: relative;
+  margin-bottom: 13px;
+  padding-left: 30px;
+  color: #303633;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.mattress-page .mattress-contrast-card li::before {
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-weight: 900;
+}
+
+.mattress-page .mattress-contrast-before li::before {
+  content: '–';
+  color: #705344;
+  font-size: 22px;
+}
+
+.mattress-page .mattress-contrast-after li::before {
+  content: '✓';
+  color: #28583F;
+  font-size: 18px;
+}
+
+.mattress-page .mattress-contrast-card p {
+  margin: 18px 0 0;
+  color: #28583F;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.mattress-page .mattress-contrast-note {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 18px;
+  padding: 18px 20px;
+  border-left: 6px solid var(--mattress-blue);
+  border-radius: 10px;
+  background: #EDF3ED;
+  color: var(--mattress-ink);
+}
+
+.mattress-page .mattress-contrast-note strong {
+  color: var(--mattress-deep);
+  font-size: 18px;
+}
+
+.mattress-page .mattress-photo-grid-secondary {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 620px;
+  margin-top: 22px;
+}
+
+@media (max-width: 880px) {
+  .mattress-page .mattress-contrast-showcase {
+    grid-template-columns: 1fr;
+  }
+
+  .mattress-page .mattress-contrast-note {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+.mattress-page .mattress-practical-panel {
+  padding: clamp(26px, 4vw, 48px);
+  min-height: 275px;
+  background: linear-gradient(135deg, #EDF3ED, #F4EBE3);
+  border-left: 7px solid #28583F;
+  color: #303633;
+  border-radius: 10px;
+}
+.mattress-page .mattress-practical-panel h3 {
+  font-size: clamp(24px, 2.8vw, 33px);
+  margin: 0 0 16px;
+}
+.mattress-page .mattress-practical-panel p {
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+
+/* V12 — Comparaison en haut de la page, explicitement illustrative. */
+.mattress-page .mattress-hero-comparison {
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+  border: 3px solid rgb(255 255 255 / 42%);
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 25px 65px rgb(48 54 51 / 28%);
+}
+.mattress-page .mattress-hero-comparison-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #EDF3ED;
+}
+.mattress-page .mattress-hero-comparison-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.mattress-page .mattress-comparison-label {
+  position: absolute;
+  top: 15px;
+  padding: 9px 16px;
+  border-radius: 5px;
+  color: white;
+  font-size: clamp(15px, 1.6vw, 19px);
+  font-weight: 850;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  box-shadow: 0 3px 10px rgb(0 0 0 / 15%);
+}
+.mattress-page .mattress-comparison-before {
+  left: 14px;
+  background: #705344;
+}
+.mattress-page .mattress-comparison-after {
+  right: 14px;
+  background: #28583F;
+}
+.mattress-page .mattress-hero-comparison figcaption {
+  padding: 13px 17px 16px;
+  color: #303633;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.55;
+}
+@media (max-width: 767px) {
+  .mattress-page .mattress-hero-comparison-media {
+    aspect-ratio: 4 / 3;
+  }
+  .mattress-page .mattress-comparison-label {
+    top: 10px;
+    padding: 7px 9px;
+  }
+  .mattress-page .mattress-hero-comparison figcaption {
+    font-size: 13px;
+  }
+}
+
+
+/* V12 mobile flow: title, before/after image, then the detail and actions. */
+.mattress-page .mattress-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  grid-template-areas:
+    "heading comparison"
+    "details comparison";
+  align-items: center;
+  column-gap: clamp(28px, 5vw, 60px);
+  row-gap: 12px;
+}
+.mattress-page .mattress-hero-heading { grid-area: heading; min-width: 0; align-self: end; }
+.mattress-page .mattress-hero-heading h1 { margin-bottom: 10px; }
+.mattress-page .mattress-hero-details { grid-area: details; min-width: 0; align-self: start; }
+.mattress-page .mattress-hero-comparison { grid-area: comparison; }
+@media (max-width: 850px) {
+  .mattress-page .mattress-hero {
+    padding: 42px 0 66px;
+  }
+  .mattress-page .mattress-hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "heading"
+      "comparison"
+      "details";
+    row-gap: 18px;
+  }
+  .mattress-page .mattress-hero-heading h1 {
+    font-size: clamp(35px, 6.5vw, 51px);
+    line-height: 1.11;
+    margin: 0;
+  }
+  .mattress-page .mattress-hero-details > p {
+    margin-top: 0;
+    font-size: 18px;
+  }
+}
+
+
+/* --- Professional V2 mattress page audit updates --- */
+.mattress-page .section-intro-left {
+  align-items: flex-start;
+}
+
+.mattress-page .mattress-sales-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 28px;
+  padding: 22px 24px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #303633 0%, #28583F 100%);
+  color: #fff;
+  box-shadow: 0 18px 38px rgb(48 54 51 / 18%);
+}
+.mattress-page .mattress-sales-banner strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: clamp(24px, 2.1vw, 32px);
+}
+.mattress-page .mattress-sales-banner p { margin: 0; color: rgba(255,255,255,.92); }
+.mattress-page .mattress-sales-banner a {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 12px;
+  background: #B99B83;
+  color: #303633;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.mattress-page .mattress-values-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(280px, .75fr);
+  gap: 28px;
+  align-items: start;
+}
+.mattress-page .mattress-value-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+.mattress-page .mattress-value-card {
+  padding: 20px 18px;
+  border-radius: 16px;
+  border: 1px solid #DCE8DC;
+  background: #fff;
+  box-shadow: 0 12px 28px rgb(48 54 51 / 8%);
+}
+.mattress-page .mattress-value-card h3 {
+  margin: 0 0 10px;
+  color: var(--mattress-deep);
+  font-size: 24px;
+}
+.mattress-page .mattress-value-card p { margin: 0; font-size: 17px; line-height: 1.7; }
+.mattress-page .mattress-values-visual {
+  margin: 0;
+  padding: 14px;
+  border-radius: 18px;
+  background: #FAFAF7;
+  border: 1px solid #DCE8DC;
+}
+.mattress-page .mattress-values-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+.mattress-page .mattress-values-visual figcaption {
+  margin-top: 10px;
+  color: #28583F;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.mattress-page .mattress-video-grid {
+  display: grid;
+  grid-template-columns: minmax(270px, .8fr) minmax(0, 1.2fr);
+  gap: 20px;
+}
+.mattress-page .mattress-video-card {
+  overflow: hidden;
+  border-radius: 18px;
+  background: #fff;
+  border: 1px solid #DCE8DC;
+  box-shadow: 0 12px 26px rgb(48 54 51 / 10%);
+}
+.mattress-page .mattress-video-card video {
+  display: block;
+  width: 100%;
+  background: #303633;
+}
+.mattress-page .mattress-video-card-portrait video {
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+}
+.mattress-page .mattress-video-card:not(.mattress-video-card-portrait) video {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.mattress-page .mattress-video-card div {
+  padding: 16px 18px 18px;
+}
+.mattress-page .mattress-video-card h3 {
+  margin: 0 0 8px;
+  color: var(--mattress-deep);
+  font-size: 23px;
+}
+.mattress-page .mattress-video-card p { margin: 0; font-size: 16px; line-height: 1.6; }
+
+@media (max-width: 1024px) {
+  .mattress-page .mattress-values-grid,
+  .mattress-page .mattress-video-grid {
+    grid-template-columns: 1fr;
+  }
+  .mattress-page .mattress-value-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .mattress-page .mattress-sales-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px;
+  }
+  .mattress-page .mattress-sales-banner strong {
+    font-size: 24px;
+  }
+  .mattress-page .mattress-sales-banner a {
+    width: 100%;
+  }
+  .mattress-page .mattress-value-card h3,
+  .mattress-page .mattress-video-card h3 {
+    font-size: 22px;
+  }
+}
+
+/* Two-video layout: one real intervention and one presentation */
+.mattress-page .mattress-video-card video { object-fit: contain; }
+@media (min-width: 1025px) { .mattress-page .mattress-video-card-portrait { max-width: 420px; width: 100%; } }
+
+
+/* Finitions commerciales et accessibilité : page matelas uniquement. */
+.mattress-page .mattress-hero-comparison-media { aspect-ratio: auto !important; height: auto !important; }
+.mattress-page .mattress-hero-comparison-media img {
+  display: block; width: 100%; height: auto !important;
+  max-height: none; object-fit: contain !important;
+}
+.mattress-page .mattress-hero-comparison figcaption {
+  background: #EDF3ED; color: #303633;
+  padding: 14px 18px; font-size: 15px; font-weight: 650; line-height: 1.65;
+}
+.mattress-page .mattress-hero-details > p { font-size: clamp(18px, 1.4vw, 21px); line-height: 1.7; }
+.mattress-page .mattress-why-intro p,
+.mattress-page .mattress-values-copy > p:not(.section-label) { font-size: 19px; line-height: 1.75; }
+.mattress-page .mattress-values-copy h2 { margin: 10px 0 16px; }
+.mattress-page .mattress-values-grid {
+  display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(230px, .7fr);
+  gap: clamp(24px, 4vw, 56px); align-items: start;
+}
+.mattress-page .mattress-value-cards { grid-template-columns: 1fr; gap: 12px; margin: 20px 0 22px; }
+.mattress-page .mattress-value-card { padding: 17px 19px; }
+.mattress-page .mattress-value-card h3 { margin: 0 0 7px; font-size: 22px; }
+.mattress-page .mattress-value-card p { margin: 0; font-size: 17px; line-height: 1.65; }
+.mattress-page .mattress-values-cta { margin-top: 6px; }
+.mattress-page .mattress-real-video { margin: 0; padding: 0; overflow: hidden;
+  border: 1px solid #DCE8DC; border-radius: 16px; background: #fff;
+  box-shadow: 0 15px 32px rgb(48 54 51 / 10%); }
+.mattress-page .mattress-real-video video { display: block; width: 100%; height: auto;
+  aspect-ratio: 9 / 16; max-height: 550px; background: #303633; object-fit: contain; }
+.mattress-page .mattress-real-video figcaption { display: flex; flex-direction: column; gap: 4px;
+  padding: 15px 18px; font-size: 16px; color: #303633; line-height: 1.5; }
+.mattress-page .mattress-real-video figcaption strong { font-size: 19px; }
+.mattress-page .mattress-sales-banner p { font-size: 17px; line-height: 1.7; }
+.mattress-page .mattress-reason p { font-size: 18px; }
+@media (max-width: 930px) {
+  .mattress-page .mattress-values-grid { grid-template-columns: 1fr; }
+  .mattress-page .mattress-real-video { max-width: 360px; width: 100%; margin-inline: auto; }
+  .mattress-page .mattress-real-video video { max-height: 500px; }
+}
+@media (max-width: 850px) {
+  .mattress-page .mattress-hero-comparison-media { aspect-ratio: auto !important; }
+  .mattress-page .mattress-hero-comparison figcaption { font-size: 15px; }
+}
+@media (max-width: 600px) {
+  .mattress-page .mattress-hero-comparison figcaption { font-size: 15px; }
+  .mattress-page .mattress-value-card p { font-size: 18px; }
+  .mattress-page .mattress-values-copy > p:not(.section-label) { font-size: 18px; }
+}
+
+/* Palette locale : aucune modification des dimensions ou de la structure. */
+.mattress-page {
+  --mattress-deep: #28583F;
+  --mattress-blue: #28583F;
+  --mattress-turquoise: #6D9174;
+  --mattress-yellow: #FAFAF7;
+  --mattress-ink: #303633;
+  --mattress-soft: #EDF3ED;
+}
+.mattress-page main {
+  --blue-950: #28583F;
+  --blue-900: #28583F;
+  --blue-800: #28583F;
+  --blue-700: #28583F;
+  --cyan: #6D9174;
+  --muted: #303633;
+  --ink: #303633;
+  --yellow: #B99B83;
+  background: #FAFAF7;
+}
+.mattress-page .mattress-hero { background: #FAFAF7; }
+.mattress-page .mattress-hero .section-label { color: #705344; }
+.mattress-page .mattress-hero h1,
+.mattress-page .mattress-hero h1 em { color: #28583F; }
+.mattress-page .mattress-hero p:not(.section-label) { color: #303633; }
+.mattress-page .mattress-hero .button-primary,
+.mattress-page main .button-primary { background: #28583F; color: #fff; }
+.mattress-page .mattress-hero .button-primary:hover,
+.mattress-page main .button-primary:hover { background: #1D4631; color: #fff; }
+.mattress-page .mattress-why { background: #EDF3ED; }
+.mattress-page .mattress-sales-banner,
+.mattress-page .mattress-cta { background: #28583F; color: #fff; }
+.mattress-page .mattress-cta h2,
+.mattress-page .mattress-cta h2 em,
+.mattress-page .mattress-cta p { color: #FAFAF7; }
+.mattress-page .mattress-cta .button-primary { background: #28583F; color: #fff; }
+.mattress-page .mattress-sales-banner a { background: #FAFAF7; color: #28583F; }
+.mattress-page .mattress-comparison-before { background: #705344; color: white; }
+.mattress-page .mattress-comparison-after { background: #28583F; color: white; }
+.mattress-page .mattress-contrast-before { background: #F4EBE3; border-color: #B99B83; }
+.mattress-page .mattress-contrast-after { background: #EDF3ED; border-color: #6D9174; }
+.mattress-page .mattress-contrast-before .mattress-contrast-kicker { background: #705344; color: white; }
+.mattress-page .mattress-contrast-after .mattress-contrast-kicker { background: #28583F; color: white; }
+.mattress-page .mobile-quote { background: #28583F; color: white; }
+.mattress-page .mobile-phone { background: #FAFAF7; color: #28583F; }
+
+/* Animation décorative, sans interaction ni impact sur la mise en page. */
+.mite-overlay { position: fixed; inset: 0; z-index: 20; pointer-events: none; overflow: hidden; }
+.mite-walker { position: absolute; width: 58px; height: 48px; left: 0; top: 0; will-change: transform; }
+.mite-walker svg { width: 100%; height: 100%; overflow: visible; }
+.mite-leg { transform-box: fill-box; transform-origin: center; animation: mite-step .32s ease-in-out infinite alternate; }
+.mite-leg:nth-child(even) { animation-direction: alternate-reverse; }
+@keyframes mite-step { from { transform: rotate(-9deg); } to { transform: rotate(9deg); } }
+.mite-steam { position: absolute; width: 170px; height: 95px; opacity: 0; will-change: transform, opacity; }
+.mite-steam span { position: absolute; width: 88px; height: 39px; border-radius: 50%; background: radial-gradient(ellipse, #fff 5%, #e6f4f8 46%, transparent 76%); filter: blur(5px); }
+@media (prefers-reduced-motion: reduce) { .mite-overlay { display: none; } }
+
+/* Mention des qualifications déclarées par le propriétaire, sans logo inventé. */
+.mattress-page .mattress-qualification {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 18px 0 22px;
+  padding: 15px 18px;
+  border-left: 5px solid #6d9174;
+  border-radius: 12px;
+  background: #f1f7f0;
+  color: #28583f;
+  font-size: 17px;
+  line-height: 1.55;
+}
+.mattress-page .mattress-qualification > span:first-child {
+  flex: none;
+  font-weight: 900;
+  font-size: 21px;
+}

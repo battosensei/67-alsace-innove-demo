@@ -1,0 +1,17 @@
+/* Trois univers 67 Alsace innove - navigation et devis clair. */
+.category-quick-form{display:grid;gap:12px;margin:18px 0 24px;padding:22px;border:1px solid rgba(255,255,255,.3);border-radius:16px;background:rgba(255,255,255,.08)}
+.category-quick-form label{color:#fff;font-size:19px;font-weight:750}
+.category-quick-form-line{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}
+.category-quick-form-line select{flex:1 1 270px;min-height:54px;padding:12px 14px;border:2px solid #d5e5e9;border-radius:10px;background:white;color:#183346;font:inherit;font-size:17px}
+.category-quick-form-line .button{flex:0 1 auto;min-height:54px}
+@media(max-width:720px){.category-quick-form{padding:16px}.category-quick-form-line .button{width:100%}}
+
+.universes-strip{padding:21px 0;background:#f4f9fa;border-top:1px solid #dfeaed;border-bottom:1px solid #dfeaed}
+.universes-strip-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.universes-strip-grid a{display:flex;flex-direction:column;justify-content:center;min-height:93px;padding:17px 20px;border:1px solid #d3e6e9;border-radius:12px;background:#fff;color:#1c4253;transition:border-color .15s ease,transform .15s ease}
+.universes-strip-grid a:hover{border-color:#7bbbc6;transform:translateY(-2px)}
+.universes-strip-grid strong{font-size:20px;line-height:1.35}
+.universes-strip-grid span{font-size:15px;line-height:1.4;color:#526c73;margin-top:3px}
+.universes-strip-grid a[aria-current="page"]{border-left:5px solid #0b799c}
+@media(max-width:750px){.universes-strip-grid{grid-template-columns:1fr}.universes-strip-grid a{min-height:73px;padding:13px 15px}}
+@media(prefers-reduced-motion:reduce){.universes-strip-grid a{transition:none}.universes-strip-grid a:hover{transform:none}}

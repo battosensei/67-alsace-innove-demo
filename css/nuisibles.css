@@ -1,0 +1,379 @@
+/* 67 Alsace innove — univers Nuisibles.
+   Ce fichier ne modifie aucun autre univers du site. */
+.nuisibles-page,
+.quote-nuisibles {
+  --pest-forest: #28583f;
+  --pest-sage: #6d9174;
+  --pest-coffee: #705344;
+  --pest-cream: #fafaf7;
+  --pest-ink: #253b34;
+  --pest-border: #d7e5d7;
+  color: var(--pest-ink);
+}
+
+.nuisibles-page .header-devis,
+.quote-nuisibles .header-devis {
+  background: var(--pest-forest);
+  color: #fff;
+}
+
+.nuisibles-page .site-nav .nav-link[aria-current="page"] {
+  color: var(--pest-forest);
+  font-weight: 850;
+}
+
+.nuisibles-page .site-nav .nav-devis,
+.quote-nuisibles .site-nav .nav-devis {
+  color: #fff;
+  background: var(--pest-forest);
+}
+
+.nuisibles-page .button:focus-visible,
+.nuisibles-page a:focus-visible,
+.nuisibles-page select:focus-visible,
+.quote-nuisibles a:focus-visible,
+.quote-nuisibles input:focus-visible {
+  outline: 3px solid #bb956e;
+  outline-offset: 3px;
+}
+
+.nuisibles-page .pest-hero {
+  position: relative;
+  padding: clamp(44px, 5vw, 88px) 0 clamp(56px, 6vw, 94px);
+  background: linear-gradient(125deg, #f8faf5, #eaf3ec);
+}
+
+.nuisibles-page .pest-hero-grid,
+.nuisibles-page .pest-approach-grid,
+.nuisibles-page .pest-video-layout,
+.nuisibles-page .pest-quote-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(26px, 4vw, 68px);
+}
+
+.nuisibles-page .pest-hero-copy,
+.nuisibles-page .pest-approach-copy,
+.nuisibles-page .pest-video-copy { min-width: 0; }
+
+.nuisibles-page .pest-eyebrow,
+.nuisibles-page .pest-kicker {
+  margin: 0 0 16px;
+  color: #3d7150;
+  font-size: 15px;
+  font-weight: 850;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.nuisibles-page h1,
+.nuisibles-page .pest-heading h2,
+.nuisibles-page .pest-approach h2,
+.nuisibles-page .pest-video h2,
+.nuisibles-page .pest-quote h2 {
+  color: #173c2b;
+  letter-spacing: -.035em;
+  line-height: 1.12;
+}
+
+.nuisibles-page h1 { margin: 0 0 22px; font-size: clamp(36px, 4.7vw, 66px); }
+.nuisibles-page h2 { margin: 0 0 18px; font-size: clamp(30px, 3.2vw, 46px); }
+.nuisibles-page h1 em, .nuisibles-page h2 em {
+  font-style: normal;
+  color: #668f6d;
+}
+
+.nuisibles-page .pest-hero-copy > p:not(.pest-eyebrow):not(.pest-hero-note),
+.nuisibles-page .pest-heading > p:not(.pest-kicker),
+.nuisibles-page .pest-approach-copy > p:not(.pest-kicker),
+.nuisibles-page .pest-video-copy > p:not(.pest-kicker),
+.nuisibles-page .pest-quote-grid > div > p:not(.pest-kicker) {
+  color: #3c5449;
+  font-size: clamp(18px, 1.65vw, 20px);
+  line-height: 1.73;
+}
+
+.nuisibles-page .pest-hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 27px 0 16px; }
+.nuisibles-page .pest-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  min-height: 54px;
+  border: 0;
+  border-radius: 10px;
+  padding: 14px 22px;
+  background: #28583f;
+  color: #fff;
+  font: inherit;
+  font-weight: 800;
+  font-size: 17px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .2s ease;
+}
+.nuisibles-page .pest-button:hover { background: #1d4430; }
+.nuisibles-page .pest-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 14px 22px;
+  border: 2px solid #7b9b81;
+  border-radius: 10px;
+  background: #fff;
+  color: #1e4533;
+  font-size: 17px;
+  font-weight: 750;
+  text-decoration: none;
+}
+.nuisibles-page .pest-hero-note { margin: 0; color: #536959; font-size: 15px; }
+
+.nuisibles-page .pest-hero-photo,
+.nuisibles-page .pest-approach-photo {
+  margin: 0;
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid #dde6dd;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 22px 48px rgba(27,65,41,.12);
+}
+.nuisibles-page figure img { display: block; width: 100%; height: auto; border-radius: 13px; }
+.nuisibles-page figure figcaption {
+  padding: 13px 10px 8px;
+  color: #4a6255;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.nuisibles-page .pest-section { padding: clamp(60px, 6vw, 100px) 0; }
+.nuisibles-page .pest-heading { max-width: 920px; margin-bottom: 30px; }
+.nuisibles-page .pest-card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.nuisibles-page .pest-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(20px, 2.3vw, 31px);
+  border: 1px solid var(--pest-border);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 10px 25px rgba(30,60,44,.05);
+}
+.nuisibles-page .pest-card-icon {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  margin-bottom: 18px;
+  background: #edf4ed;
+  color: var(--pest-forest);
+  font-size: 16px;
+  font-weight: 850;
+}
+.nuisibles-page .pest-card h3 { margin: 0 0 14px; color: #234a35; font-size: clamp(21px, 2vw, 26px); }
+.nuisibles-page .pest-card p { margin: 0 0 18px; color: #465e50; font-size: 17px; line-height: 1.65; }
+.nuisibles-page .pest-card a { margin-top: auto; color: #245c3e; font-weight: 800; font-size: 16px; text-decoration: underline; text-underline-offset: 5px; }
+
+.nuisibles-page .pest-approach { background: #f3f6f1; }
+.nuisibles-page .pest-steps { padding: 0; margin: 28px 0; list-style: none; counter-reset: pest; }
+.nuisibles-page .pest-steps li { position: relative; counter-increment: pest; padding: 0 0 24px 54px; }
+.nuisibles-page .pest-steps li::before {
+  content: counter(pest);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  background: var(--pest-sage);
+  font-weight: 800;
+}
+.nuisibles-page .pest-steps b { display: block; color: #234a35; font-size: 20px; }
+.nuisibles-page .pest-steps span { display: block; color: #506253; font-size: 17px; line-height: 1.64; }
+
+.nuisibles-page .pest-video { background: #fff; }
+.nuisibles-page .pest-video-frame {
+  position: relative;
+  min-width: 0;
+  min-height: 230px;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid #bdcebd;
+  background: #edf2e8;
+}
+.nuisibles-page .pest-video-fallback img { width: 100%; height: auto; display: block; }
+.nuisibles-page .pest-video-tag {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  max-width: calc(100% - 28px);
+  padding: 11px 15px;
+  border-radius: 8px;
+  background: rgba(26,54,40,.88);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: .04em;
+}
+.nuisibles-page .pest-video-frame video { width: 100%; height: auto; max-height: 460px; background: #122e24; }
+.nuisibles-page .pest-video-frame video[hidden] { display: none; }
+.nuisibles-page .pest-inline-link { color: #245c3e; font-weight: 800; font-size: 18px; }
+
+.nuisibles-page .pest-quote { background: #e6efe6; }
+.nuisibles-page .pest-quick-form {
+  display: grid;
+  gap: 13px;
+  padding: clamp(22px, 3vw, 36px);
+  border-radius: 18px;
+  border: 1px solid #cee2ce;
+  background: #fff;
+  box-shadow: 0 20px 46px rgba(25,60,40,.09);
+}
+.nuisibles-page .pest-quick-form label { color: #213e2e; font-weight: 800; font-size: 19px; }
+.nuisibles-page .pest-quick-form select {
+  min-height: 56px;
+  padding: 12px 14px;
+  border-radius: 9px;
+  border: 2px solid #c9d8cb;
+  color: #28412e;
+  background: #fff;
+  font-size: 18px;
+  font-family: inherit;
+}
+.nuisibles-page .pest-quick-form small { color: #526457; font-size: 14px; line-height: 1.5; }
+.nuisibles-page .pest-trust { font-weight: 700; }
+
+.quote-nuisibles .quote-section,
+.quote-nuisibles .quote-cta-section { background: #e7f0e7; }
+.quote-nuisibles .quote-intro h1,
+.quote-nuisibles .quote-intro h2 { color: #224934; }
+.quote-nuisibles .form-submit .button { background: var(--pest-forest); color: #fff; }
+
+@media (max-width: 1110px) {
+  .nuisibles-page .pest-card-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 830px) {
+  .nuisibles-page .pest-hero-grid,
+  .nuisibles-page .pest-approach-grid,
+  .nuisibles-page .pest-video-layout,
+  .nuisibles-page .pest-quote-grid { grid-template-columns: 1fr; }
+  .nuisibles-page .pest-hero-actions .button { width: 100%; }
+  .nuisibles-page .pest-hero-photo { max-width: 700px; }
+}
+@media (max-width: 520px) {
+  .nuisibles-page .pest-card-grid { grid-template-columns: 1fr; }
+  .nuisibles-page .pest-card { padding: 22px; }
+  .nuisibles-page .pest-section { padding: 54px 0; }
+  .nuisibles-page .pest-hero { padding: 39px 0 57px; }
+  .nuisibles-page .pest-hero h1 { font-size: clamp(33px, 9.5vw, 44px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nuisibles-page .pest-button { transition: none; }
+}
+
+/* Devis Nuisibles : contrastes garantis sur le formulaire dédié. */
+.quote-nuisibles .quote-intro { color: #223f2f; }
+.quote-nuisibles .quote-intro h2 { color: #183c2b; }
+.quote-nuisibles .quote-intro h2 em { color: #507a5a; }
+.quote-nuisibles .quote-intro p,
+.quote-nuisibles .quote-steps p,
+.quote-nuisibles .quote-call small { color: #2e4d3b; }
+.quote-nuisibles .section-label.light { color: #426d4c; }
+.quote-nuisibles .quote-call a { color: #245c3e; }
+.quote-nuisibles .quote-steps span { background: #d3e6d5; color: #1d472f; }
+
+
+/* Prestations issues de la grille commerciale, sans tarification publique. */
+.nuisibles-page .pest-services-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.nuisibles-page .pest-service-card {
+  border-top: 5px solid var(--pest-sage);
+  padding: clamp(24px, 2.8vw, 36px);
+}
+.nuisibles-page .pest-service-card h3 {
+  font-size: clamp(23px, 2vw, 30px);
+  line-height: 1.24;
+  max-width: 24ch;
+}
+.nuisibles-page .pest-service-card .pest-audience {
+  color: #355747;
+  font-weight: 700;
+  font-size: 16px;
+  margin-top: auto;
+}
+.nuisibles-page .pest-service-card > a {
+  margin-top: 14px;
+  align-self: flex-start;
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  border-bottom: 2px solid currentColor;
+  text-decoration: none;
+}
+.nuisibles-page .pest-services-note {
+  margin-top: 22px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #42584a;
+}
+.nuisibles-page .pest-video-fallback {position:relative;}
+@media (max-width: 700px) {
+  .nuisibles-page .pest-services-grid { grid-template-columns: 1fr; }
+  .nuisibles-page .pest-service-card { padding: 24px; }
+  .nuisibles-page .pest-service-card h3 { max-width: none; }
+}
+
+/* Mention des qualifications déclarées par le propriétaire, sans label inventé. */
+.nuisibles-page .pest-qualification {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 20px 0 16px;
+  padding: 14px 18px;
+  border: 1px solid #bdd5bf;
+  border-left: 5px solid #28583f;
+  border-radius: 12px;
+  background: #f0f7ef;
+  color: #234a35;
+  font-size: 17px;
+  line-height: 1.55;
+}
+.nuisibles-page .pest-qualification > span:first-child {
+  flex: none;
+  color: #296648;
+  font-size: 21px;
+  font-weight: 900;
+}
+
+/* Small screens: long service labels must never widen the quote grid. */
+.nuisibles-page .pest-quote-grid > *,
+.nuisibles-page .pest-quick-form,
+.nuisibles-page .pest-quick-form > * {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.nuisibles-page .pest-quick-form select,
+.nuisibles-page .pest-quick-form button {
+  width: 100%;
+  max-width: 100%;
+}
+@media (max-width: 520px) {
+  .nuisibles-page .pest-quick-form button {
+    white-space: normal;
+    overflow-wrap: break-word;
+    text-align: center;
+  }
+}
