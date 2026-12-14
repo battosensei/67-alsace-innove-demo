@@ -1,0 +1,42 @@
+/* Retouche typographique des trois pages de présentation. */
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fonts/fraunces-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fonts/fraunces-latin-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 500 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("../fonts/source-sans-3-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+}
+#contenu :is(h1, h2, h3):not(form *) {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 650;
+  letter-spacing: -0.035em;
+}
+#contenu :is(h1, h2, h3) em:not(form *) {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 550;
+  font-style: italic;
+  letter-spacing: -0.035em;
+}
+#contenu p:not(form *):not(:is(.section-label, .pest-eyebrow, .pest-kicker, .pest-audience, .field-hint, .mattress-quick-form-note, .photo-legal-note)) {
+  font-family: "Source Sans 3", "Avenir Next", "Segoe UI", Arial, sans-serif;
+}
+
+
+/* Préserve une césure naturelle pour la phrase du pinceau. */
+@media (max-width: 520px) {
+  #contenu .hero-title-paint #hero-title { text-wrap: pretty; }
+}
